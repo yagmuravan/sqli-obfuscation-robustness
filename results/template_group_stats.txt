@@ -1,0 +1,5 @@
+Benzersiz grup: 8,327
+Ortalama grup boyutu: 3.70; medyan: 1; en büyük 5 grup: [1304, 853, 659, 643, 535]
+En büyük grubun veri payı: %4.23
+Tek elemanlı şablon sayısı: 6,251
+Her iki sınıfı da içeren şablon: 7 (satır: 1,683, %5.5)

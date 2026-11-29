@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+scikit-learn==1.9.1
+torch==2.14.1
+transformers==5.22.1

@@ -1,0 +1,5 @@
+,seed,seed,n_train,n_train,n_val,n_val,n_test,n_test,test_pct,test_pct,val_pct,val_pct,test_attack_pct,test_attack_pct,train_attack_pct,train_attack_pct,ov_exact_raw,ov_exact_raw,ov_near,ov_near,ov_template_strict,ov_template_strict,ov_template_struct,ov_template_struct,ov_group,ov_group,ov_template_val_test,ov_template_val_test
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+kind,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+grouped,5.5,3.03,21569.7,0.48,3082.3,0.48,6163.0,0.0,20.0,0.0,10.0,0.0,36.7,0.0,36.71,0.0,0.0,0.0,0.0,0.0,20.47,0.57,0.0,0.0,0.0,0.0,20.42,0.58
+random,5.5,3.03,21570.0,0.0,3082.0,0.0,6163.0,0.0,20.0,0.0,10.0,0.0,36.7,0.0,36.71,0.0,0.0,0.0,19.28,0.38,87.57,0.45,85.47,0.51,77.48,0.44,76.1,0.43
