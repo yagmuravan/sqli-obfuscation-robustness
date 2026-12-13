@@ -6,3 +6,8 @@ work/
 *.pkl
 __pycache__/
 .ipynb_checkpoints/
+
+# Sanal ortam ve yerel artıklar
+.venv/
+venv/
+*.zip
