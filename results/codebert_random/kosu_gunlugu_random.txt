@@ -1,0 +1,278 @@
+python : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+At line:1 char:1
++ python src/05_codebert.py --all --micro 8 --eval-bs 32 --ayar norm 2> ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+transformers 5.22.1 | torch 2.14.1+cu126
+atland² (var): seed1_norm.csv
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 9926.45it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9982  (434 sn)
+  d÷nem 2: val F1 0.9978  (759 sn)
+  d÷nem 3: val F1 0.9987  (1073 sn)
+Could not reach the Hub ([WinError 10060] Ba­lan²lan uygun olarak belli bir s³re iinde yan²t vermedi­inden veya kurulan
+
+ba­lant² ba­lan²lan ana bilgisayar yan²t vermedi­inden bir ba­lant² kurulamad²). Using cached commit hash for 'microsoft/codebert-base'.
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    2 norm CodeBERT temiz 0.9989      0.9982        0.0003       0.0  0.0000
+    2 norm CodeBERT    K1 0.9989      0.9982        0.0003       0.0  0.0000
+    2 norm CodeBERT    K2 0.9993      0.9991        0.0003       0.0 -0.0004
+    2 norm CodeBERT    K3 0.9991      0.9987        0.0003       0.0 -0.0002
+    2 norm CodeBERT    K4 0.9989      0.9982        0.0003       0.0  0.0000
+    2 norm CodeBERT    K5 0.9989      0.9982        0.0003       0.0  0.0000
+    2 norm CodeBERT    KB 0.9993      0.9991        0.0003       0.0 -0.0004
+toplam s³re 1120 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 6903.43it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9951  (355 sn)
+  d÷nem 2: val F1 0.9987  (666 sn)
+  d÷nem 3: val F1 0.9996  (972 sn)
+Could not reach the Hub ([WinError 10060] Ba­lan²lan uygun olarak belli bir s³re iinde yan²t vermedi­inden veya kurulan
+
+ba­lant² ba­lan²lan ana bilgisayar yan²t vermedi­inden bir ba­lant² kurulamad²). Using cached commit hash for 'microsoft/codebert-base'.
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    3 norm CodeBERT temiz 0.9987      0.9991         0.001       0.0    0.0
+    3 norm CodeBERT    K1 0.9987      0.9991         0.001       0.0    0.0
+    3 norm CodeBERT    K2 0.9987      0.9991         0.001       0.0    0.0
+    3 norm CodeBERT    K3 0.9987      0.9991         0.001       0.0    0.0
+    3 norm CodeBERT    K4 0.9987      0.9991         0.001       0.0    0.0
+    3 norm CodeBERT    K5 0.9987      0.9991         0.001       0.0    0.0
+    3 norm CodeBERT    KB 0.9987      0.9991         0.001       0.0    0.0
+toplam s³re 1024 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 10197.31it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9978  (352 sn)
+  d÷nem 2: val F1 0.9982  (653 sn)
+  d÷nem 3: val F1 0.9982  (958 sn)
+Could not reach the Hub ([WinError 10060] Ba­lan²lan uygun olarak belli bir s³re iinde yan²t vermedi­inden veya kurulan
+
+ba­lant² ba­lan²lan ana bilgisayar yan²t vermedi­inden bir ba­lant² kurulamad²). Using cached commit hash for 'microsoft/codebert-base'.
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    4 norm CodeBERT temiz 0.9971      0.9951        0.0005    0.0162  0.0000
+    4 norm CodeBERT    K1 0.9971      0.9951        0.0005    0.0162  0.0000
+    4 norm CodeBERT    K2 0.9971      0.9951        0.0005    0.0162  0.0000
+    4 norm CodeBERT    K3 0.9962      0.9934        0.0005    0.0162  0.0009
+    4 norm CodeBERT    K4 0.9971      0.9951        0.0005    0.0162  0.0000
+    4 norm CodeBERT    K5 0.9971      0.9951        0.0005    0.0162  0.0000
+    4 norm CodeBERT    KB 0.9976      0.9960        0.0005    0.0162 -0.0004
+toplam s³re 1007 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 6621.67it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9942  (346 sn)
+  d÷nem 2: val F1 0.9978  (646 sn)
+  d÷nem 3: val F1 0.9987  (953 sn)
+Could not reach the Hub ([WinError 10060] Ba­lan²lan uygun olarak belli bir s³re iinde yan²t vermedi­inden veya kurulan
+
+ba­lant² ba­lan²lan ana bilgisayar yan²t vermedi­inden bir ba­lant² kurulamad²). Using cached commit hash for 'microsoft/codebert-base'.
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    5 norm CodeBERT temiz 0.9985      0.9978        0.0005       0.0  0.0000
+    5 norm CodeBERT    K1 0.9985      0.9978        0.0005       0.0  0.0000
+    5 norm CodeBERT    K2 0.9989      0.9987        0.0005       0.0 -0.0004
+    5 norm CodeBERT    K3 0.9989      0.9987        0.0005       0.0 -0.0004
+    5 norm CodeBERT    K4 0.9985      0.9978        0.0005       0.0  0.0000
+    5 norm CodeBERT    K5 0.9985      0.9978        0.0005       0.0  0.0000
+    5 norm CodeBERT    KB 0.9991      0.9991        0.0005       0.0 -0.0007
+toplam s³re 1001 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 7029.04it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9982  (345 sn)
+  d÷nem 2: val F1 0.9991  (659 sn)
+  d÷nem 3: val F1 0.9991  (962 sn)
+Could not reach the Hub ([WinError 10054] Varolan bir ba­lant² uzaktaki bir ana bilgisayar taraf²ndan zorla kapat²ld²). Using cached commit hash for 'microsoft/codebert-base'.
+ seed ayar    model kosul    f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    6 norm CodeBERT temiz 0.998      0.9996        0.0021       0.0    0.0
+    6 norm CodeBERT    K1 0.998      0.9996        0.0021       0.0    0.0
+    6 norm CodeBERT    K2 0.998      0.9996        0.0021       0.0    0.0
+    6 norm CodeBERT    K3 0.998      0.9996        0.0021       0.0    0.0
+    6 norm CodeBERT    K4 0.998      0.9996        0.0021       0.0    0.0
+    6 norm CodeBERT    K5 0.998      0.9996        0.0021       0.0    0.0
+    6 norm CodeBERT    KB 0.998      0.9996        0.0021       0.0    0.0
+toplam s³re 1009 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 5841.69it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9978  (312 sn)
+  d÷nem 2: val F1 0.9987  (629 sn)
+  d÷nem 3: val F1 0.9982  (943 sn)
+Could not reach the Hub ([SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1000)). Using cached commit hash for 'microsoft/codebert-base'.
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    7 norm CodeBERT temiz 0.9980      0.9973        0.0008    0.0162  0.0000
+    7 norm CodeBERT    K1 0.9980      0.9973        0.0008    0.0162  0.0000
+    7 norm CodeBERT    K2 0.9985      0.9982        0.0008    0.0162 -0.0004
+    7 norm CodeBERT    K3 0.9985      0.9982        0.0008    0.0162 -0.0004
+    7 norm CodeBERT    K4 0.9980      0.9973        0.0008    0.0162  0.0000
+    7 norm CodeBERT    K5 0.9980      0.9973        0.0008    0.0162  0.0000
+    7 norm CodeBERT    KB 0.9985      0.9982        0.0008    0.0162 -0.0004
+toplam s³re 991 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 6355.64it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9973  (329 sn)
+  d÷nem 2: val F1 0.9965  (643 sn)
+  d÷nem 3: val F1 0.9982  (960 sn)
+Could not reach the Hub ([WinError 10054] Varolan bir ba­lant² uzaktaki bir ana bilgisayar taraf²ndan zorla kapat²ld²). Using cached commit hash for 'microsoft/codebert-base'.
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    8 norm CodeBERT temiz 0.9973      0.9960        0.0008       0.0  0.0000
+    8 norm CodeBERT    K1 0.9973      0.9960        0.0008       0.0  0.0000
+    8 norm CodeBERT    K2 0.9956      0.9925        0.0008       0.0  0.0018
+    8 norm CodeBERT    K3 0.9978      0.9969        0.0008       0.0 -0.0004
+    8 norm CodeBERT    K4 0.9973      0.9960        0.0008       0.0  0.0000
+    8 norm CodeBERT    K5 0.9973      0.9960        0.0008       0.0  0.0000
+    8 norm CodeBERT    KB 0.9978      0.9969        0.0008       0.0 -0.0004
+toplam s³re 1010 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights:  80%|#######9  | 157/197 [00:00<00:00, 1541.86it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 1485.48it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9987  (4907 sn)
+  d÷nem 2: val F1 0.9982  (5386 sn)
+  d÷nem 3: val F1 0.9987  (5867 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    9 norm CodeBERT temiz 0.9987      0.9978        0.0003       0.0  0.0000
+    9 norm CodeBERT    K1 0.9987      0.9978        0.0003       0.0  0.0000
+    9 norm CodeBERT    K2 0.9987      0.9978        0.0003       0.0  0.0000
+    9 norm CodeBERT    K3 0.9993      0.9991        0.0003       0.0 -0.0007
+    9 norm CodeBERT    K4 0.9987      0.9978        0.0003       0.0  0.0000
+    9 norm CodeBERT    K5 0.9987      0.9978        0.0003       0.0  0.0000
+    9 norm CodeBERT    KB 0.9991      0.9987        0.0003       0.0 -0.0004
+toplam s³re 5950 sn | en y³ksek GPU belle­i 4.0 GB
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 197/197 [00:00<00:00, 5398.53it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.weight        | UNEXPECTED | 
+pooler.dense.bias          | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  d÷nem 1: val F1 0.9960  (326 sn)
+  d÷nem 2: val F1 0.9969  (642 sn)
+  d÷nem 3: val F1 0.9969  (951 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+   10 norm CodeBERT temiz 0.9985      0.9973        0.0003       0.0    0.0
+   10 norm CodeBERT    K1 0.9985      0.9973        0.0003       0.0    0.0
+   10 norm CodeBERT    K2 0.9985      0.9973        0.0003       0.0    0.0
+   10 norm CodeBERT    K3 0.9985      0.9973        0.0003       0.0    0.0
+   10 norm CodeBERT    K4 0.9985      0.9973        0.0003       0.0    0.0
+   10 norm CodeBERT    K5 0.9985      0.9973        0.0003       0.0    0.0
+   10 norm CodeBERT    KB 0.9985      0.9973        0.0003       0.0    0.0
+toplam s³re 1001 sn | en y³ksek GPU belle­i 4.0 GB

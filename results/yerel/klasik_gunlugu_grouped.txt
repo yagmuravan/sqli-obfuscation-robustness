@@ -1,0 +1,36 @@
+raw LR {1: 0.9902, 10: 0.9947, 100: 0.9956, 1000: 0.9969, 10000: 0.9965, 100000: 0.9965} -> seçilen 1000
+raw SVM {0.1: 0.9906, 1: 0.9956, 10: 0.996, 100: 0.996} -> seçilen 10
+raw RF {1: 0.9947, 2: 0.9915, 5: 0.9902} -> seçilen 1
+norm LR {1: 0.9884, 10: 0.9933, 100: 0.9906, 1000: 0.9942, 10000: 0.9942, 100000: 0.9947} -> seçilen 100000
+norm SVM {0.1: 0.9897, 1: 0.9942, 10: 0.9942, 100: 0.9942} -> seçilen 10
+norm RF {1: 0.9924, 2: 0.9911, 5: 0.9888} -> seçilen 1
+tohum 1 bitti, 13 sn
+tohum 2 bitti, 26 sn
+tohum 3 bitti, 38 sn
+tohum 4 bitti, 51 sn
+tohum 5 bitti, 63 sn
+tohum 6 bitti, 76 sn
+tohum 7 bitti, 88 sn
+tohum 8 bitti, 101 sn
+tohum 9 bitti, 113 sn
+tohum 10 bitti, 125 sn
+
+Temiz F1 (10 tohum ort ± sd)
+              mean     std
+ayar model                
+norm LR     0.9858  0.0136
+     RF     0.9953  0.0012
+     SVM    0.9868  0.0118
+raw  LR     0.9940  0.0058
+     RF     0.9957  0.0012
+     SVM    0.9959  0.0010
+
+ΔF1 ortalama (temiz − gizlenmiş)
+kosul           K1      K2      K3      K4      K5      KB
+ayar model                                                
+norm LR     0.0000  0.0049  0.0096  0.0000  0.0004  0.0223
+     RF     0.0000  0.0334  0.1759  0.0000  0.0008  0.3558
+     SVM    0.0000  0.0114  0.0559  0.0000  0.0008  0.0874
+raw  LR     0.0011  0.0023  0.0126  0.0006  0.0007  0.1136
+     RF     0.0047  0.0088  0.0407  0.0014  0.0008  0.4551
+     SVM    0.0020  0.0067  0.0717  0.0012  0.0006  0.3228

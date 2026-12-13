@@ -1,0 +1,8 @@
+# Kaggle (Sajid) ve BCCC ham/türetilmiş metinleri lisans/dağıtım kısıtı nedeniyle depoya konmaz
+data/raw/
+data/external/
+data/processed/
+work/
+*.pkl
+__pycache__/
+.ipynb_checkpoints/

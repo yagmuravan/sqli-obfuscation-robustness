@@ -1,0 +1,18 @@
+BCCC ham satır: 11011 | normalleştirme sonrası benzersiz: 11003 | çıkarılan: 8
+Sajid ile exact (ham metin) örtüşmesi: 0 / 11003 (%0.00) | BCCC benzersiz anahtar: 11003
+Sajid ile canon örtüşmesi: 0 / 11003 (%0.00) | BCCC benzersiz anahtar: 11003
+Sajid ile near örtüşmesi: 0 / 11003 (%0.00) | BCCC benzersiz anahtar: 4186
+Sajid ile template örtüşmesi: 1615 / 11003 (%14.68) | BCCC benzersiz anahtar: 3304
+Sajid ile grup anahtarı örtüşmesi: 1615 / 11003 (%14.68) | BCCC benzersiz anahtar: 3304
+Uzunluk (karakter): medyan 505 | ort 514.8 | p95 907 | maks 1049
+Sajid uzunluk medyan 48 | Sajid saldırı medyan 86
+
+Gizleme özeti (10 tohum ort): değişen % / geçerli %
+      degisen  gecerli  uzunluk_medyan
+aile                                  
+K1      95.88    100.0           505.0
+K2      99.97    100.0           550.0
+K3      99.98    100.0           591.8
+K4      99.95    100.0           503.0
+K5      68.64    100.0           500.9
+KB     100.00    100.0           590.4

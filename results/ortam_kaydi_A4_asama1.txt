@@ -1,0 +1,8 @@
+A4 · Aşama 1 · Ortam kaydı ve klasik koşunun yeniden üretimi
+Python 3.13.18 · Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39
+numpy 2.5.3 · pandas 3.0.5 · scipy 1.18.1 · scikit-learn 1.9.1
+Betikler: 01_prepare_data -> 03_make_obfuscated -> 04_classical (A3'teki ızgarayla, değişiklik yok)
+Veri: 30.919 -> 30.815 (19.504 normal / 11.311 saldırı); 8 ünite testi geçti
+Koşu süresi: 336 sn (2 çekirdekli CPU, 10 tohum x raw/norm x LR/SVM/RF)
+Karşılaştırma: A3 sonuç dosyası (scikit-learn 1.6.1) ile 1.9.1 yeniden koşusu, 420 satır, F1/duyarlılık/yanlış alarm/ΔF1
+Sonuç: en büyük mutlak fark 0,0; farklı satır sayısı 0 -> iki sürüm arasında fark yok.

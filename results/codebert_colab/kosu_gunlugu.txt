@@ -1,0 +1,581 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+GPU: Tesla T4
+transformers 5.22.1 | torch 2.14.1+cu130
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 23973.01it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9973  (179 sn)
+  dönem 2: val F1 0.9982  (352 sn)
+  dönem 3: val F1 0.9987  (523 sn)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/pandas/io/pickle.py", line 202, in read_pickle
+    return pickle.load(handles.handle)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+TypeError: StringDtype.__init__() takes from 1 to 2 positional arguments but 3 were given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/pandas/compat/pickle_compat.py", line 35, in load_reduce
+    stack[-1] = func(*args)
+                ~~~~^^^^^^^
+TypeError: StringDtype.__init__() takes from 1 to 2 positional arguments but 3 were given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/content/sqli/src/05_codebert.py", line 133, in <module>
+    main(ap.parse_args())
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "/content/sqli/src/05_codebert.py", line 125, in main
+    kos(seed, ayar).to_csv(dosya, index=False)
+    ~~~^^^^^^^^^^^^
+  File "/content/sqli/src/05_codebert.py", line 106, in kos
+    te = pd.read_pickle(ROOT / f"work/obf/obf_seed{seed}.pkl")
+  File "/usr/local/lib/python3.13/dist-packages/pandas/io/pickle.py", line 207, in read_pickle
+    return pc.load(handles.handle, encoding=None)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/pandas/compat/pickle_compat.py", line 231, in load
+    return up.load()
+           ~~~~~~~^^
+  File "/usr/lib/python3.13/pickle.py", line 1250, in load
+    dispatch[key[0]](self)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/pandas/compat/pickle_compat.py", line 55, in load_reduce
+    elif args and issubclass(args[0], PeriodArray):
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: issubclass() arg 1 must be a class
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+GPU: Tesla T4
+transformers 5.22.1 | torch 2.14.1+cu130
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6473.05it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9960  (195 sn)
+  dönem 2: val F1 0.9978  (385 sn)
+  dönem 3: val F1 0.9987  (574 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    1  raw CodeBERT temiz 0.9987      0.9982        0.0005       0.0 0.0000
+    1  raw CodeBERT    K1 0.9982      0.9973        0.0005       0.0 0.0004
+    1  raw CodeBERT    K2 0.9987      0.9982        0.0005       0.0 0.0000
+    1  raw CodeBERT    K3 0.9987      0.9982        0.0005       0.0 0.0000
+    1  raw CodeBERT    K4 0.9987      0.9982        0.0005       0.0 0.0000
+    1  raw CodeBERT    K5 0.9987      0.9982        0.0005       0.0 0.0000
+    1  raw CodeBERT    KB 0.9982      0.9973        0.0005       0.0 0.0004
+toplam süre 611 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 21602.04it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9956  (127 sn)
+  dönem 2: val F1 0.9965  (252 sn)
+  dönem 3: val F1 0.9960  (377 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    1 norm CodeBERT temiz 0.9982      0.9987        0.0013       0.0 0.0000
+    1 norm CodeBERT    K1 0.9982      0.9987        0.0013       0.0 0.0000
+    1 norm CodeBERT    K2 0.9982      0.9987        0.0013       0.0 0.0000
+    1 norm CodeBERT    K3 0.9982      0.9987        0.0013       0.0 0.0000
+    1 norm CodeBERT    K4 0.9982      0.9987        0.0013       0.0 0.0000
+    1 norm CodeBERT    K5 0.9982      0.9987        0.0013       0.0 0.0000
+    1 norm CodeBERT    KB 0.9980      0.9982        0.0013       0.0 0.0002
+toplam süre 407 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 18858.33it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9924  (190 sn)
+  dönem 2: val F1 0.9947  (380 sn)
+  dönem 3: val F1 0.9960  (568 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    2  raw CodeBERT temiz 0.9989      0.9987        0.0005       0.0  0.0000
+    2  raw CodeBERT    K1 0.9978      0.9965        0.0005       0.0  0.0011
+    2  raw CodeBERT    K2 0.9989      0.9987        0.0005       0.0  0.0000
+    2  raw CodeBERT    K3 0.9985      0.9978        0.0005       0.0  0.0004
+    2  raw CodeBERT    K4 0.9989      0.9987        0.0005       0.0  0.0000
+    2  raw CodeBERT    K5 0.9991      0.9991        0.0005       0.0 -0.0002
+    2  raw CodeBERT    KB 0.9897      0.9805        0.0005       0.0  0.0092
+toplam süre 605 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 21523.26it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9888  (127 sn)
+  dönem 2: val F1 0.9965  (253 sn)
+  dönem 3: val F1 0.9965  (379 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    2 norm CodeBERT temiz 0.9987      0.9973           0.0       0.0  0.0000
+    2 norm CodeBERT    K1 0.9987      0.9973           0.0       0.0  0.0000
+    2 norm CodeBERT    K2 0.9989      0.9978           0.0       0.0 -0.0002
+    2 norm CodeBERT    K3 0.9993      0.9987           0.0       0.0 -0.0007
+    2 norm CodeBERT    K4 0.9987      0.9973           0.0       0.0  0.0000
+    2 norm CodeBERT    K5 0.9987      0.9973           0.0       0.0  0.0000
+    2 norm CodeBERT    KB 0.9996      0.9991           0.0       0.0 -0.0009
+toplam süre 408 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11967.58it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9960  (193 sn)
+  dönem 2: val F1 0.9987  (383 sn)
+  dönem 3: val F1 0.9987  (570 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    3  raw CodeBERT temiz 0.9985      0.9973        0.0003    0.0162  0.0000
+    3  raw CodeBERT    K1 0.9978      0.9960        0.0003    0.0162  0.0007
+    3  raw CodeBERT    K2 0.9985      0.9973        0.0003    0.0162  0.0000
+    3  raw CodeBERT    K3 0.9989      0.9982        0.0003    0.0162 -0.0004
+    3  raw CodeBERT    K4 0.9985      0.9973        0.0003    0.0162  0.0000
+    3  raw CodeBERT    K5 0.9985      0.9973        0.0003    0.0162  0.0000
+    3  raw CodeBERT    KB 0.9987      0.9978        0.0003    0.0162 -0.0002
+toplam süre 607 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11018.51it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9965  (127 sn)
+  dönem 2: val F1 0.9973  (253 sn)
+  dönem 3: val F1 0.9969  (377 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    3 norm CodeBERT temiz 0.9971      0.9973        0.0018    0.0162  0.0000
+    3 norm CodeBERT    K1 0.9971      0.9973        0.0018    0.0162  0.0000
+    3 norm CodeBERT    K2 0.9971      0.9973        0.0018    0.0162  0.0000
+    3 norm CodeBERT    K3 0.9973      0.9978        0.0018    0.0162 -0.0002
+    3 norm CodeBERT    K4 0.9971      0.9973        0.0018    0.0162  0.0000
+    3 norm CodeBERT    K5 0.9971      0.9973        0.0018    0.0162  0.0000
+    3 norm CodeBERT    KB 0.9973      0.9978        0.0018    0.0162 -0.0002
+toplam süre 407 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11529.57it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9978  (190 sn)
+  dönem 2: val F1 0.9978  (377 sn)
+  dönem 3: val F1 0.9978  (563 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    4  raw CodeBERT temiz 1.0000      1.0000           0.0    0.0162 0.0000
+    4  raw CodeBERT    K1 0.9998      0.9996           0.0    0.0162 0.0002
+    4  raw CodeBERT    K2 1.0000      1.0000           0.0    0.0162 0.0000
+    4  raw CodeBERT    K3 1.0000      1.0000           0.0    0.0162 0.0000
+    4  raw CodeBERT    K4 1.0000      1.0000           0.0    0.0162 0.0000
+    4  raw CodeBERT    K5 1.0000      1.0000           0.0    0.0162 0.0000
+    4  raw CodeBERT    KB 1.0000      1.0000           0.0    0.0162 0.0000
+toplam süre 601 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 19457.40it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9852  (126 sn)
+  dönem 2: val F1 0.9960  (249 sn)
+  dönem 3: val F1 0.9960  (373 sn)
+ seed ayar    model kosul  f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    4 norm CodeBERT temiz 1.0         1.0           0.0    0.0162    0.0
+    4 norm CodeBERT    K1 1.0         1.0           0.0    0.0162    0.0
+    4 norm CodeBERT    K2 1.0         1.0           0.0    0.0162    0.0
+    4 norm CodeBERT    K3 1.0         1.0           0.0    0.0162    0.0
+    4 norm CodeBERT    K4 1.0         1.0           0.0    0.0162    0.0
+    4 norm CodeBERT    K5 1.0         1.0           0.0    0.0162    0.0
+    4 norm CodeBERT    KB 1.0         1.0           0.0    0.0162    0.0
+toplam süre 404 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 24377.57it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9973  (190 sn)
+  dönem 2: val F1 0.9978  (377 sn)
+  dönem 3: val F1 0.9991  (565 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    5  raw CodeBERT temiz 0.9991      0.9987        0.0003       0.0  0.0000
+    5  raw CodeBERT    K1 0.9993      0.9991        0.0003       0.0 -0.0002
+    5  raw CodeBERT    K2 0.9991      0.9987        0.0003       0.0  0.0000
+    5  raw CodeBERT    K3 0.9989      0.9982        0.0003       0.0  0.0002
+    5  raw CodeBERT    K4 0.9991      0.9987        0.0003       0.0  0.0000
+    5  raw CodeBERT    K5 0.9991      0.9987        0.0003       0.0  0.0000
+    5  raw CodeBERT    KB 0.9987      0.9978        0.0003       0.0  0.0004
+toplam süre 603 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 15544.10it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9969  (128 sn)
+  dönem 2: val F1 0.9987  (252 sn)
+  dönem 3: val F1 0.9987  (377 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    5 norm CodeBERT temiz 0.9989      0.9978           0.0       0.0 0.0000
+    5 norm CodeBERT    K1 0.9989      0.9978           0.0       0.0 0.0000
+    5 norm CodeBERT    K2 0.9985      0.9969           0.0       0.0 0.0004
+    5 norm CodeBERT    K3 0.9989      0.9978           0.0       0.0 0.0000
+    5 norm CodeBERT    K4 0.9989      0.9978           0.0       0.0 0.0000
+    5 norm CodeBERT    K5 0.9989      0.9978           0.0       0.0 0.0000
+    5 norm CodeBERT    KB 0.9847      0.9699           0.0       0.0 0.0142
+toplam süre 406 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 14944.44it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9929  (189 sn)
+  dönem 2: val F1 0.9969  (376 sn)
+  dönem 3: val F1 0.9973  (566 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    6  raw CodeBERT temiz 0.9996      0.9991           0.0       0.0 0.0000
+    6  raw CodeBERT    K1 0.9987      0.9973           0.0       0.0 0.0009
+    6  raw CodeBERT    K2 0.9996      0.9991           0.0       0.0 0.0000
+    6  raw CodeBERT    K3 0.9996      0.9991           0.0       0.0 0.0000
+    6  raw CodeBERT    K4 0.9996      0.9991           0.0       0.0 0.0000
+    6  raw CodeBERT    K5 0.9996      0.9991           0.0       0.0 0.0000
+    6  raw CodeBERT    KB 0.9993      0.9987           0.0       0.0 0.0002
+toplam süre 604 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 15893.02it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9951  (127 sn)
+  dönem 2: val F1 0.9960  (252 sn)
+  dönem 3: val F1 0.9965  (378 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    6 norm CodeBERT temiz 0.9989      0.9996         0.001       0.0 0.0000
+    6 norm CodeBERT    K1 0.9989      0.9996         0.001       0.0 0.0000
+    6 norm CodeBERT    K2 0.9989      0.9996         0.001       0.0 0.0000
+    6 norm CodeBERT    K3 0.9987      0.9991         0.001       0.0 0.0002
+    6 norm CodeBERT    K4 0.9989      0.9996         0.001       0.0 0.0000
+    6 norm CodeBERT    K5 0.9989      0.9996         0.001       0.0 0.0000
+    6 norm CodeBERT    KB 0.9989      0.9996         0.001       0.0 0.0000
+toplam süre 409 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 22643.33it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9987  (192 sn)
+  dönem 2: val F1 0.9978  (380 sn)
+  dönem 3: val F1 0.9996  (567 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    7  raw CodeBERT temiz 0.9996      0.9996        0.0003       0.0 0.0000
+    7  raw CodeBERT    K1 0.9985      0.9973        0.0003       0.0 0.0011
+    7  raw CodeBERT    K2 0.9996      0.9996        0.0003       0.0 0.0000
+    7  raw CodeBERT    K3 0.9996      0.9996        0.0003       0.0 0.0000
+    7  raw CodeBERT    K4 0.9996      0.9996        0.0003       0.0 0.0000
+    7  raw CodeBERT    K5 0.9996      0.9996        0.0003       0.0 0.0000
+    7  raw CodeBERT    KB 0.9996      0.9996        0.0003       0.0 0.0000
+toplam süre 604 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 16442.36it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9991  (128 sn)
+  dönem 2: val F1 0.9991  (253 sn)
+  dönem 3: val F1 0.9973  (378 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    7 norm CodeBERT temiz 0.9982      0.9973        0.0005       0.0  0.0000
+    7 norm CodeBERT    K1 0.9982      0.9973        0.0005       0.0  0.0000
+    7 norm CodeBERT    K2 0.9985      0.9978        0.0005       0.0 -0.0002
+    7 norm CodeBERT    K3 0.9989      0.9987        0.0005       0.0 -0.0007
+    7 norm CodeBERT    K4 0.9982      0.9973        0.0005       0.0  0.0000
+    7 norm CodeBERT    K5 0.9982      0.9973        0.0005       0.0  0.0000
+    7 norm CodeBERT    KB 0.9985      0.9978        0.0005       0.0 -0.0002
+toplam süre 407 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 16533.49it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9982  (194 sn)
+  dönem 2: val F1 0.9974  (381 sn)
+  dönem 3: val F1 0.9978  (568 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    8  raw CodeBERT temiz 0.9973      0.9965         0.001       0.0  0.0000
+    8  raw CodeBERT    K1 0.9969      0.9956         0.001       0.0  0.0004
+    8  raw CodeBERT    K2 0.9982      0.9982         0.001       0.0 -0.0009
+    8  raw CodeBERT    K3 0.9982      0.9982         0.001       0.0 -0.0009
+    8  raw CodeBERT    K4 0.9978      0.9973         0.001       0.0 -0.0004
+    8  raw CodeBERT    K5 0.9973      0.9965         0.001       0.0  0.0000
+    8  raw CodeBERT    KB 0.9980      0.9978         0.001       0.0 -0.0007
+toplam süre 606 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 15883.24it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9978  (128 sn)
+  dönem 2: val F1 0.9982  (253 sn)
+  dönem 3: val F1 0.9982  (378 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    8 norm CodeBERT temiz 0.9991      0.9987        0.0003       0.0  0.0000
+    8 norm CodeBERT    K1 0.9991      0.9987        0.0003       0.0  0.0000
+    8 norm CodeBERT    K2 0.9993      0.9991        0.0003       0.0 -0.0002
+    8 norm CodeBERT    K3 0.9993      0.9991        0.0003       0.0 -0.0002
+    8 norm CodeBERT    K4 0.9991      0.9987        0.0003       0.0  0.0000
+    8 norm CodeBERT    K5 0.9991      0.9987        0.0003       0.0  0.0000
+    8 norm CodeBERT    KB 0.9993      0.9991        0.0003       0.0 -0.0002
+toplam süre 408 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11624.13it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9973  (191 sn)
+  dönem 2: val F1 0.9974  (381 sn)
+  dönem 3: val F1 0.9987  (570 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+    9  raw CodeBERT temiz 0.9989      0.9982        0.0003       0.0 0.0000
+    9  raw CodeBERT    K1 0.9978      0.9960        0.0003       0.0 0.0011
+    9  raw CodeBERT    K2 0.9989      0.9982        0.0003       0.0 0.0000
+    9  raw CodeBERT    K3 0.9989      0.9982        0.0003       0.0 0.0000
+    9  raw CodeBERT    K4 0.9989      0.9982        0.0003       0.0 0.0000
+    9  raw CodeBERT    K5 0.9989      0.9982        0.0003       0.0 0.0000
+    9  raw CodeBERT    KB 0.9982      0.9969        0.0003       0.0 0.0007
+toplam süre 606 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 15999.49it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9969  (127 sn)
+  dönem 2: val F1 0.9978  (253 sn)
+  dönem 3: val F1 0.9982  (379 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+    9 norm CodeBERT temiz 0.9980      0.9969        0.0005       0.0  0.0000
+    9 norm CodeBERT    K1 0.9980      0.9969        0.0005       0.0  0.0000
+    9 norm CodeBERT    K2 0.9982      0.9973        0.0005       0.0 -0.0002
+    9 norm CodeBERT    K3 0.9985      0.9978        0.0005       0.0 -0.0004
+    9 norm CodeBERT    K4 0.9980      0.9969        0.0005       0.0  0.0000
+    9 norm CodeBERT    K5 0.9980      0.9969        0.0005       0.0  0.0000
+    9 norm CodeBERT    KB 0.9985      0.9978        0.0005       0.0 -0.0004
+toplam süre 408 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 12306.42it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9982  (192 sn)
+  dönem 2: val F1 0.9978  (378 sn)
+  dönem 3: val F1 0.9982  (565 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan  delta
+   10  raw CodeBERT temiz 0.9989      0.9991        0.0008       0.0 0.0000
+   10  raw CodeBERT    K1 0.9987      0.9987        0.0008       0.0 0.0002
+   10  raw CodeBERT    K2 0.9989      0.9991        0.0008       0.0 0.0000
+   10  raw CodeBERT    K3 0.9989      0.9991        0.0008       0.0 0.0000
+   10  raw CodeBERT    K4 0.9989      0.9991        0.0008       0.0 0.0000
+   10  raw CodeBERT    K5 0.9989      0.9991        0.0008       0.0 0.0000
+   10  raw CodeBERT    KB 0.9989      0.9991        0.0008       0.0 0.0000
+toplam süre 601 sn | en yüksek GPU belleği 9.1 GB
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 12695.76it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: microsoft/codebert-base
+Key                        | Status     | 
+---------------------------+------------+-
+pooler.dense.bias          | UNEXPECTED | 
+pooler.dense.weight        | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  dönem 1: val F1 0.9969  (128 sn)
+  dönem 2: val F1 0.9960  (251 sn)
+  dönem 3: val F1 0.9982  (375 sn)
+ seed ayar    model kosul     f1  duyarlilik  yanlis_alarm  kirpilan   delta
+   10 norm CodeBERT temiz 0.9982      0.9978        0.0008       0.0  0.0000
+   10 norm CodeBERT    K1 0.9982      0.9978        0.0008       0.0  0.0000
+   10 norm CodeBERT    K2 0.9987      0.9987        0.0008       0.0 -0.0004
+   10 norm CodeBERT    K3 0.9989      0.9991        0.0008       0.0 -0.0007
+   10 norm CodeBERT    K4 0.9982      0.9978        0.0008       0.0  0.0000
+   10 norm CodeBERT    K5 0.9982      0.9978        0.0008       0.0  0.0000
+   10 norm CodeBERT    KB 0.9989      0.9991        0.0008       0.0 -0.0007
+toplam süre 404 sn | en yüksek GPU belleği 9.1 GB
