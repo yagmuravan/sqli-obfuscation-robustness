@@ -1,8 +1,8 @@
 # SQL enjeksiyonu tespitinde klasik ve dönüştürücü modellerin gizlemeye dayanıklılığı
 
-Yağmur Avan (435868) · Danışman: Mustafa Bilgehan İmamoğlu · Bitirme Projesi (YBS), A4 aşaması
+Yağmur Avan (435868) · Danışman: Mustafa Bilgehan İmamoğlu · Bitirme Projesi (YBS), A5 aşaması · teslim etiketi: `v1.0-a5`
 
-Bu depo, raporun Bölüm 3 (Yöntem), Bölüm 4 (Deneysel kurgu) ve Bölüm 5 (Bulgular) için gereken kodu ve sonuç tablolarını içerir.
+Bu depo, raporun Bölüm 3 (Yöntem), Bölüm 4 (Deneysel kurgu) ve Bölüm 5 (Bulgular) için gereken ve Bölüm 6'daki (Tartışma) sayıların dayandığı kodu ve sonuç tablolarını içerir.
 
 ## Dizin yapısı
 ```
@@ -20,7 +20,9 @@ Bu depo, raporun Bölüm 3 (Yöntem), Bölüm 4 (Deneysel kurgu) ve Bölüm 5 (B
 │   ├── 04b_lr_izgara.py, 04c_taban_yuzey.py, 04d_mindf.py   # duyarlılık analizleri
 │   ├── 05_codebert.py        # CodeBERT ince ayarı (GPU); --pilot, --all, --bccc, --ayar, --micro, --eval-bs
 │   ├── 06_bccc_hazirla.py, 07_bccc_klasik.py                # BCCC bağımsız testi
-│   └── 08_stats.py, 08b_h1_analiz.py, 08c_bccc_analiz.py, 08d_ek_kontroller.py, 08e_rastgele_analiz.py
+│   ├── 08_stats.py, 08b_h1_analiz.py, 08c_bccc_analiz.py, 08d_ek_kontroller.py, 08e_rastgele_analiz.py
+│   ├── 09_bicim_izi.py       # A5: dönüşüm izi denetimi (model eğitilmez)
+│   └── 09b_mindf_test.py     # A5: sözlük eşiğine göre model farkı testi (keşfedici)
 ├── notebooks/                # Colab sarmalayıcıları (Sajid CodeBERT, ilk koşu)
 ├── splits/                   # yalnızca tamsayı kimlik listeleri
 ├── results/                  # tüm sonuç tabloları (aşağıya bakın)
@@ -41,6 +43,9 @@ python src/08b_h1_analiz.py                      # birincil analiz (results/code
 BOLME=random python src/03_make_obfuscated.py; BOLME=random python src/04_classical.py
 BOLME=random python src/05_codebert.py --all --micro 8 --eval-bs 32
 python src/08e_rastgele_analiz.py
+# A5 ek analizleri (keşfedici):
+python src/09_bicim_izi.py          # -> results/bicim_izi.csv (Tablo 5.21)
+python src/09b_mindf_test.py        # -> results/mindf_h1_duyarlilik.csv (Tablo 5.20)
 ```
 Windows PowerShell'de ortam değişkeni için `$env:BOLME="random"` yazılır ve iş bitince `Remove-Item Env:BOLME` ile temizlenir.
 
