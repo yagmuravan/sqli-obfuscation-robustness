@@ -1,6 +1,6 @@
 """04b - Lojistik Regresyon ızgarasının genişletilmesi (A3 geri bildirimi, danışman yorumu).
 
-A3'te seçilen C = 1000 ızgaranın üst sınırındaydı. Izgara 10^4 ve 10^5 ile genişletilir; seçim yine yalnızca
+A3'te seçilen C = 1000 ızgaranın üst sınırındaydı. Izgara 10^4 - 10^7 ile genişletilir; seçim yine yalnızca
 tohum 1'in doğrulama kümesinde yapılır. max_iter = 1000 ve ayrıca yakınsama uyarısı sayılır.
 Çıktı: results/lr_izgara.csv (ayar, C, val_f1, yakinsama_uyarisi)
 """
@@ -18,7 +18,7 @@ spec = importlib.util.spec_from_file_location("klasik", ROOT / "src/04_classical
 K = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(K)
 
-IZGARA_LR = [1, 10, 100, 1000, 10000, 100000]
+IZGARA_LR = [1, 10, 100, 1000, 10000, 100000, 1000000, 10000000]
 tr, va, _ = K.yukle(1)
 rows = []
 for ayar in ("raw", "norm"):
